@@ -1,0 +1,63 @@
+{
+  "status": "PARTIAL_SOURCE_AUDIT",
+  "checked_at_utc": "2026-12-27",
+  "user_supplied_and_verified_locally": [
+    {
+      "item": "8129x8129 16-bit grayscale heightmap",
+      "file": "Import/Heightmap/heightmap_8129_stationen_eben.png",
+      "validation": "PNG header and pixel range 0..65533 verified"
+    },
+    {
+      "item": "8129x8129 forest mask",
+      "file": "Import/Forest/Forest_8129_liftfrei.png",
+      "validation": "PNG header and 8-bit grayscale range verified"
+    },
+    {
+      "item": "Map design constraints, lift count, piste list and piste difficulties",
+      "source": "user specification in chat",
+      "validation": "Lift and piste CSV row counts checked; geometry remains unverified"
+    }
+  ],
+  "external_source_checks": [
+    {
+      "source": "Official Kreischberg website",
+      "urls": [
+        "https://www.kreischberg.at/",
+        "https://www.kreischberg.at/winter/skigebiet/pistenplan/",
+        "https://www.kreischberg.at/sitemap.xml",
+        "https://www.kreischberg.at/robots.txt"
+      ],
+      "result": "UNAVAILABLE_DNS",
+      "data_imported": false
+    },
+    {
+      "source": "Intermaps",
+      "url": "https://winter.intermaps.com/kreischberg",
+      "discovery": "Third-party GitHub dataset Pisteday/Pisteday, data/liftstatus/report.md",
+      "reported_match_rate": "73 percent of named lifts matched by that dataset",
+      "result": "UNAVAILABLE_DNS",
+      "classification": "discovery lead only, not verified official geometry",
+      "data_imported": false
+    }
+  ],
+  "excluded_unverified_sources": [
+    {
+      "source": "korondibenedek/APEX-Alpine-Ski-website, js/data/resorts/murau.js",
+      "reason": "The map uses schematic x/y coordinates, contains no geographic coordinates, and does not match the user's requested piste inventory reliably."
+    },
+    {
+      "source": "Other GitHub resort catalog snippets",
+      "reason": "Third-party summaries are not primary sources and do not provide verified station or piste geometry."
+    }
+  ],
+  "current_open_categories": [
+    "Lift station positions and route lines",
+    "Piste centerlines, including Intermaps placement of 1c and 4a",
+    "Official piste difficulty/color cross-check against overview-board image",
+    "Restaurant and experience-point locations",
+    "Station plateau checks against actual station coordinates",
+    "Real neighboring terrain for distant-view rings"
+  ],
+  "savegames_modified": false,
+  "no_unverified_geodata_imported": true
+}

@@ -1,0 +1,254 @@
+{
+  "status": "PREPARATION_CONTROL",
+  "source_heightmap": "/root/WRS3-ModdingSDK/Plugins/WRS_Extern/Kreischberg_1zu1/Import/Heightmap/heightmap_8129_stationen_eben.png",
+  "heightmap_size": [
+    8129,
+    8129
+  ],
+  "pixel_spacing_m": 1.259687538442613,
+  "required_station_clearance_m": 60.0,
+  "flatness_metric": "Local 16-bit height stddev; threshold is internal 16-bit tolerance, not meters",
+  "required_station_flatness_std16": 300.0,
+  "coordinate_policy": "No coordinates invented; empty entries remain OPEN_UNCONFIRMED",
+  "station_rows": 39,
+  "coordinates_present": 0,
+  "checked": [],
+  "open_stations": [
+    {
+      "LiftSlot": "Kreischberg_Liftslot_01",
+      "Station": "Tal",
+      "Status": "OPEN_UNCONFIRMED",
+      "Source": ""
+    },
+    {
+      "LiftSlot": "Kreischberg_Liftslot_01",
+      "Station": "Mittel",
+      "Status": "OPEN_UNCONFIRMED",
+      "Source": ""
+    },
+    {
+      "LiftSlot": "Kreischberg_Liftslot_01",
+      "Station": "Berg",
+      "Status": "OPEN_UNCONFIRMED",
+      "Source": ""
+    },
+    {
+      "LiftSlot": "Kreischberg_Liftslot_02",
+      "Station": "Tal",
+      "Status": "OPEN_UNCONFIRMED",
+      "Source": ""
+    },
+    {
+      "LiftSlot": "Kreischberg_Liftslot_02",
+      "Station": "Mittel",
+      "Status": "OPEN_UNCONFIRMED",
+      "Source": ""
+    },
+    {
+      "LiftSlot": "Kreischberg_Liftslot_02",
+      "Station": "Berg",
+      "Status": "OPEN_UNCONFIRMED",
+      "Source": ""
+    },
+    {
+      "LiftSlot": "Kreischberg_Liftslot_03",
+      "Station": "Tal",
+      "Status": "OPEN_UNCONFIRMED",
+      "Source": ""
+    },
+    {
+      "LiftSlot": "Kreischberg_Liftslot_03",
+      "Station": "Mittel",
+      "Status": "OPEN_UNCONFIRMED",
+      "Source": ""
+    },
+    {
+      "LiftSlot": "Kreischberg_Liftslot_03",
+      "Station": "Berg",
+      "Status": "OPEN_UNCONFIRMED",
+      "Source": ""
+    },
+    {
+      "LiftSlot": "Kreischberg_Liftslot_04",
+      "Station": "Tal",
+      "Status": "OPEN_UNCONFIRMED",
+      "Source": ""
+    },
+    {
+      "LiftSlot": "Kreischberg_Liftslot_04",
+      "Station": "Mittel",
+      "Status": "OPEN_UNCONFIRMED",
+      "Source": ""
+    },
+    {
+      "LiftSlot": "Kreischberg_Liftslot_04",
+      "Station": "Berg",
+      "Status": "OPEN_UNCONFIRMED",
+      "Source": ""
+    },
+    {
+      "LiftSlot": "Kreischberg_Liftslot_05",
+      "Station": "Tal",
+      "Status": "OPEN_UNCONFIRMED",
+      "Source": ""
+    },
+    {
+      "LiftSlot": "Kreischberg_Liftslot_05",
+      "Station": "Mittel",
+      "Status": "OPEN_UNCONFIRMED",
+      "Source": ""
+    },
+    {
+      "LiftSlot": "Kreischberg_Liftslot_05",
+      "Station": "Berg",
+      "Status": "OPEN_UNCONFIRMED",
+      "Source": ""
+    },
+    {
+      "LiftSlot": "Kreischberg_Liftslot_06",
+      "Station": "Tal",
+      "Status": "OPEN_UNCONFIRMED",
+      "Source": ""
+    },
+    {
+      "LiftSlot": "Kreischberg_Liftslot_06",
+      "Station": "Mittel",
+      "Status": "OPEN_UNCONFIRMED",
+      "Source": ""
+    },
+    {
+      "LiftSlot": "Kreischberg_Liftslot_06",
+      "Station": "Berg",
+      "Status": "OPEN_UNCONFIRMED",
+      "Source": ""
+    },
+    {
+      "LiftSlot": "Kreischberg_Liftslot_07",
+      "Station": "Tal",
+      "Status": "OPEN_UNCONFIRMED",
+      "Source": ""
+    },
+    {
+      "LiftSlot": "Kreischberg_Liftslot_07",
+      "Station": "Mittel",
+      "Status": "OPEN_UNCONFIRMED",
+      "Source": ""
+    },
+    {
+      "LiftSlot": "Kreischberg_Liftslot_07",
+      "Station": "Berg",
+      "Status": "OPEN_UNCONFIRMED",
+      "Source": ""
+    },
+    {
+      "LiftSlot": "Kreischberg_Liftslot_08",
+      "Station": "Tal",
+      "Status": "OPEN_UNCONFIRMED",
+      "Source": ""
+    },
+    {
+      "LiftSlot": "Kreischberg_Liftslot_08",
+      "Station": "Mittel",
+      "Status": "OPEN_UNCONFIRMED",
+      "Source": ""
+    },
+    {
+      "LiftSlot": "Kreischberg_Liftslot_08",
+      "Station": "Berg",
+      "Status": "OPEN_UNCONFIRMED",
+      "Source": ""
+    },
+    {
+      "LiftSlot": "Kreischberg_Liftslot_09",
+      "Station": "Tal",
+      "Status": "OPEN_UNCONFIRMED",
+      "Source": ""
+    },
+    {
+      "LiftSlot": "Kreischberg_Liftslot_09",
+      "Station": "Mittel",
+      "Status": "OPEN_UNCONFIRMED",
+      "Source": ""
+    },
+    {
+      "LiftSlot": "Kreischberg_Liftslot_09",
+      "Station": "Berg",
+      "Status": "OPEN_UNCONFIRMED",
+      "Source": ""
+    },
+    {
+      "LiftSlot": "Kreischberg_10er_Sektion_I",
+      "Station": "Tal",
+      "Status": "OPEN_UNCONFIRMED",
+      "Source": ""
+    },
+    {
+      "LiftSlot": "Kreischberg_10er_Sektion_I",
+      "Station": "Mittel",
+      "Status": "CONFIRMED_GARAGE_STATION",
+      "Source": "User_specification"
+    },
+    {
+      "LiftSlot": "Kreischberg_10er_Sektion_I",
+      "Station": "Berg",
+      "Status": "OPEN_UNCONFIRMED",
+      "Source": ""
+    },
+    {
+      "LiftSlot": "Kreischberg_10er_Sektion_II",
+      "Station": "Tal",
+      "Status": "OPEN_UNCONFIRMED",
+      "Source": ""
+    },
+    {
+      "LiftSlot": "Kreischberg_10er_Sektion_II",
+      "Station": "Mittel",
+      "Status": "CONFIRMED_GARAGE_STATION",
+      "Source": "User_specification"
+    },
+    {
+      "LiftSlot": "Kreischberg_10er_Sektion_II",
+      "Station": "Berg",
+      "Status": "OPEN_UNCONFIRMED",
+      "Source": ""
+    },
+    {
+      "LiftSlot": "Kreischberg_Liftslot_12",
+      "Station": "Tal",
+      "Status": "OPEN_UNCONFIRMED",
+      "Source": ""
+    },
+    {
+      "LiftSlot": "Kreischberg_Liftslot_12",
+      "Station": "Mittel",
+      "Status": "OPEN_UNCONFIRMED",
+      "Source": ""
+    },
+    {
+      "LiftSlot": "Kreischberg_Liftslot_12",
+      "Station": "Berg",
+      "Status": "OPEN_UNCONFIRMED",
+      "Source": ""
+    },
+    {
+      "LiftSlot": "Kreischberg_Liftslot_13",
+      "Station": "Tal",
+      "Status": "OPEN_UNCONFIRMED",
+      "Source": ""
+    },
+    {
+      "LiftSlot": "Kreischberg_Liftslot_13",
+      "Station": "Mittel",
+      "Status": "OPEN_UNCONFIRMED",
+      "Source": ""
+    },
+    {
+      "LiftSlot": "Kreischberg_Liftslot_13",
+      "Station": "Berg",
+      "Status": "OPEN_UNCONFIRMED",
+      "Source": ""
+    }
+  ],
+  "savegames_modified": false,
+  "no_buildings_generated": true
+}

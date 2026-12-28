@@ -1,0 +1,14 @@
+SlotName,OSMLiftRef,Role,StationCount,GarageStation,Status
+Kreischberg_Liftslot_01,OFFEN,alpine_lift,1,,OPEN_UNCONFIRMED
+Kreischberg_Liftslot_02,OFFEN,alpine_lift,1,,OPEN_UNCONFIRMED
+Kreischberg_Liftslot_03,OFFEN,alpine_lift,1,,OPEN_UNCONFIRMED
+Kreischberg_Liftslot_04,OFFEN,alpine_lift,1,,OPEN_UNCONFIRMED
+Kreischberg_Liftslot_05,OFFEN,alpine_lift,1,,OPEN_UNCONFIRMED
+Kreischberg_Liftslot_06,OFFEN,alpine_lift,1,,OPEN_UNCONFIRMED
+Kreischberg_Liftslot_07,OFFEN,alpine_lift,1,,OPEN_UNCONFIRMED
+Kreischberg_Liftslot_08,OFFEN,alpine_lift,1,,OPEN_UNCONFIRMED
+Kreischberg_Liftslot_09,OFFEN,alpine_lift,1,,OPEN_UNCONFIRMED
+Kreischberg_10er_Sektion_I,OFFEN,alpine_lift,3,Mittelstation,OPEN_UNCONFIRMED
+Kreischberg_10er_Sektion_II,OFFEN,alpine_lift,3,Mittelstation,OPEN_UNCONFIRMED
+Kreischberg_Liftslot_12,OFFEN,alpine_lift,1,,OPEN_UNCONFIRMED
+Kreischberg_Liftslot_13,OFFEN,alpine_lift,1,,OPEN_UNCONFIRMED

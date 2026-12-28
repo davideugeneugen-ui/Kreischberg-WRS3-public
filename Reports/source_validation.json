@@ -1,0 +1,19 @@
+{
+  "source": "lokale Anhänge",
+  "heightmap": {
+    "file": "heightmap_8129_stationen_eben.png",
+    "size": [8129, 8129],
+    "mode": "I;16",
+    "range": [0, 65533]
+  },
+  "forest_mask": {
+    "file": "Forest_8129_liftfrei.png",
+    "size": [8129, 8129],
+    "mode": "L",
+    "range": [0, 255]
+  },
+  "savegames_modified": false,
+  "target_plugin": "Kreischberg_1zu1",
+  "target_level": "LV_Kreischberg_WP",
+  "status": "baseline_prepared_not_imported"
+}

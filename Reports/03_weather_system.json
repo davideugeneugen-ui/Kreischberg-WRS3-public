@@ -1,0 +1,20 @@
+{
+  "status": "SDK_SOURCE_SCAN",
+  "savegames_modified": false,
+  "editor_control": "03_Analyze_WeatherSystem.py",
+  "confirmed_from_sdk": {
+    "sample_map_actor_files_contain_SnowSystem_class_name": false,
+    "sample_weatherSituationKey": "PartlyCloudy",
+    "snow_rvt_textures_present": true,
+    "rw_manager_present": true
+  },
+  "important": "Der aktuelle Kreischberg-Level muss im Unreal Editor separat geprüft werden. Der SDK-Sample-Befund beweist nicht den Zustand einer anderen Map.",
+  "open_editor_check": [
+    "ASnowSystem im Level",
+    "Wetter-/Sky-Actor im Level",
+    "RWManager im Level",
+    "RVT Height und Snow ColorNormal",
+    "Snow-Layer an Landscape-Material gebunden",
+    "Aktive Wettersequenz mit HeavySnow oder LightSnow"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "status": "PREPARATION_ONLY",
+  "lift_count": 13,
+  "piste_count": 33,
+  "source": "user_specification",
+  "open_items": [
+    "OSM-Liftlinien und Stationen",
+    "Intermaps-Lagen 1c und 4a",
+    "Offizielle/Gastronomie-/Erlebnispunktkoordinaten",
+    "Fotografische Uebersichtstafel"
+  ],
+  "savegames_modified": false
+}

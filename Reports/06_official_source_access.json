@@ -1,0 +1,27 @@
+{
+  "status": "BLOCKED_NETWORK_DNS",
+  "checked_at_utc": "2026-12-27",
+  "official_domain": "https://www.kreischberg.at/",
+  "attempted_urls": [
+    "https://www.kreischberg.at/",
+    "https://www.kreischberg.at/winter/skigebiet/pistenplan/",
+    "https://www.kreischberg.at/sitemap.xml",
+    "https://www.kreischberg.at/robots.txt"
+  ],
+  "result": "All requests failed before HTTP response because the hostname could not be resolved in this session.",
+  "source_data_imported": false,
+  "station_coordinates_updated": false,
+  "piste_geometry_updated": false,
+  "open_requirements": [
+    "Official piste overview image or publicly downloadable piste map",
+    "Intermaps link or export",
+    "Lift station positions and route references"
+  ],
+  "intermaps_discovery_lead": {
+    "url": "https://winter.intermaps.com/kreischberg",
+    "discovered_in": "Pisteday/Pisteday, data/liftstatus/report.md",
+    "reported_named_lift_match_rate": "73 percent",
+    "verification": "The Intermaps host also failed DNS resolution in this session; no geometry imported."
+  },
+  "policy": "No coordinates, route geometry, or piste facts invented."
+}
